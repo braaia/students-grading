@@ -1,0 +1,14 @@
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\bin\Debug\net8.0\StudentsGrading.exe
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\bin\Debug\net8.0\StudentsGrading.deps.json
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\bin\Debug\net8.0\StudentsGrading.runtimeconfig.json
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\bin\Debug\net8.0\StudentsGrading.dll
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\bin\Debug\net8.0\StudentsGrading.pdb
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.AssemblyInfoInputs.cache
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.AssemblyInfo.cs
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.csproj.CoreCompileInputs.cache
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.dll
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\refint\StudentsGrading.dll
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.pdb
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\StudentsGrading.genruntimeconfig.cache
+C:\Users\Braia\Documents\VS Code\03. C#\StudentsGrading\obj\Debug\net8.0\ref\StudentsGrading.dll
